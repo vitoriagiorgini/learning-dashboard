@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📊 Dashboard Analytics - Next.js & Shadcn/UI
 
-## Getting Started
+Este projeto é um **Dashboard de Vendas** moderno e responsivo, desenvolvido com o objetivo de explorar as capacidades do **Next.js** e a eficiência da componentização com **Shadcn/UI**.
 
-First, run the development server:
+> [\!IMPORTANT]
+> **Nota de Simulação:** Este é um projeto de simulação fictícia. Os dados exibidos (vendas, clientes e métricas) **não são reais** e não estão sendo consumidos de APIs externas. A construção foi realizada exclusivamente para fins de estudo de interface, arquitetura de sistemas e conceitos iniciais de desenvolvimento web moderno.
+
+-----
+
+## 🚀 Tecnologias e Conceitos Explorados
+
+O foco deste repositório foi sair do básico e entender como construir sistemas robustos que acompanham as demandas reais do mercado:
+
+  * **Next.js (App Router):** Utilização do framework para estruturação de rotas e otimização de performance.
+  * **Componentização Avançada:** Criação de interfaces modulares e reutilizáveis, facilitando a manutenção e escalabilidade do código.
+  * **Shadcn/UI & Tailwind CSS:** Implementação de componentes de interface consistentes, acessíveis e com design refinado.
+  * **SSR & SSG:** Estudos iniciais sobre *Server-Side Rendering* e *Static Site Generation* para entender como o Next.js lida com renderização e SEO.
+  * **Responsividade Total:** Interface adaptável para Desktop e Mobile, garantindo uma experiência fluida em qualquer dispositivo.
+  * **Gráficos e Métricas:** Implementação visual de dados para simular um ambiente real de tomada de decisão.
+
+-----
+
+## 🛠️ Funcionalidades Simuladas
+
+  * **Overview de Vendas:** Gráficos de barras comparativos de faturamento mensal.
+  * **Card de Métricas:** Visualização rápida de total de vendas, novos clientes e pedidos diários.
+  * **Gestão de Clientes:** Listagem dos últimos clientes cadastrados com avatares e contatos.
+  * **Menu Lateral/Mobile:** Sistema de navegação intuitivo com *Drawer* para dispositivos móveis.
+
+-----
+
+## 🏁 Como Rodar o Projeto
+
+Siga os passos abaixo para executar o projeto localmente:
 
 ```bash
+# Clone este repositório
+git clone https://github.com/vitoriagiorgini/learning-dashboard.git
+
+# Entre na pasta do projeto
+cd learning-dashboard
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+-----
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧠 Aprendizado
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Este projeto marca meus primeiros passos no ecossistema **Next.js**. O maior desafio e foco foi entender como equilibrar uma interface chamativa com um código limpo, seguro e performático. Esta experiência preparou o terreno para a criação de sistemas cada vez mais eficazes, focados em conversão e alinhados às melhores práticas de engenharia de software.
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
